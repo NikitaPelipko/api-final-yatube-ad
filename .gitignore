@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments
+/.venv/
+/venv/
+/env/
+.env
+.env.*
+!.env.example
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+.coverage.*
+/htmlcov/
+
+# Local Django data
+/yatube_api/db.sqlite3
+/yatube_api/db.sqlite3-*
+/yatube_api/media/
